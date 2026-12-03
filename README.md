@@ -22,6 +22,7 @@ your own shell on macOS, Windows and Linux.
 - [Platform notes](#platform-notes)
 - [Troubleshooting](#troubleshooting)
 - [Development](#development)
+- [License](#license)
 
 ## The problem it solves
 
@@ -306,3 +307,7 @@ Try the server in the MCP Inspector (needs Node):
 ```bash
 npx @modelcontextprotocol/inspector uv --directory . run shell-mcp
 ```
+
+## License
+
+[MIT](LICENSE)
