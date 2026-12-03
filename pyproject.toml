@@ -1,0 +1,17 @@
+[project]
+name = "shell-mcp"
+version = "0.2.0"
+description = "Local MCP server that lets an LLM run shell, bash, zsh, cmd and PowerShell commands"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["mcp>=2.3,<3"]
+
+[project.scripts]
+shell-mcp = "shell_mcp:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = ["pytest>=8"]
